@@ -7,11 +7,7 @@ import {motion} from 'framer-motion';
 
 const cardVariants = {
   hidden: {opacity: 0, y: 28},
-  visible: (i: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: {duration: 0.5, delay: i * 0.08, ease: 'easeOut'},
-  }),
+  visible: {opacity: 1, y: 0},
 };
 
 const Services = () => {
@@ -40,11 +36,11 @@ const Services = () => {
           {servicesItems.map((service, index) => (
             <motion.div
               key={index}
-              custom={index}
               variants={cardVariants}
               initial={"hidden"}
               whileInView={"visible"}
               viewport={{once: true, margin: '-40px'}}
+              transition={{duration: 0.5, delay: index * 0.08, ease: 'easeOut' as const}}
               className={"group overflow-hidden rounded-3xl border border-gray-100 bg-white shadow-sm dark:border-gray-700 dark:bg-gray-800"}>
               <div className={"relative h-52 overflow-hidden"}>
                 <img

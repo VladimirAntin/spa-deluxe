@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode for Tailwind v4 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Spa Deluxe — ocean blue & warm gold luxury palette */
+@theme {
+    --color-primary: #2b7fab;
+    --color-primary-dark: #1d6089;
+    --color-secondary: #52a8cb;
+    --color-secondary-dark: #3a8faf;
+    --color-accent: #eaf4f8;
+    --color-accent-dark: #7cc4df;
+}
+
+/* Keep anchor targets visible under the fixed navbar. */
+[id] {
+    scroll-margin-top: 5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}

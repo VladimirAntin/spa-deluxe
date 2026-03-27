@@ -1,0 +1,170 @@
+const common = {
+  // ── Navigation ──────────────────────────────────────────────
+  Početna: 'Home',
+  Usluge: 'Services',
+  'Naša Ponuda': 'Our Offers',
+  Ponuda: 'Offers',
+  'O Nama': 'About Us',
+  Kontakt: 'Contact',
+  'Rezervišite Termin': 'Book Now',
+  'Na početnoj': 'On home page',
+  Stranice: 'Pages',
+
+  // ── Hero ────────────────────────────────────────────────────
+  'Spa & Wellness — Niš': 'Spa & Wellness — Niš',
+  'Vaš odmor je naša <0>strast i briga</0>': 'Your rest is our <0>passion and care</0>',
+  'Vaš prostor za <0>savršeno opuštanje</0>': 'Your place for <0>perfect relaxation</0>',
+  'Premium spa & wellness centar u srcu Niša. Prepustite se opuštanju, obnavljanju i luksuzu koji zaslužujete.':
+    'Premium spa & wellness centre in the heart of Niš. Surrender to relaxation, renewal and the luxury you deserve.',
+  'Pozovite Nas': 'Call Us',
+  'Zadovoljnih Gostiju': 'Happy Guests',
+  'Godina Iskustva': 'Years of Experience',
+  'Stopa Zadovoljstva': 'Satisfaction Rate',
+
+  // ── Services ────────────────────────────────────────────────
+  'Naše Usluge': 'Our Services',
+  'Kompletna ponuda spa & wellness tretmana za vaše opuštanje i obnovu':
+    'A complete range of spa & wellness treatments for your relaxation and renewal',
+  Masaže: 'Massages',
+  'Prepustite se potpunom opuštanju uz naše profesionalne masaže. Od klasične relaksacione do duboke tkivne masaže — svaki tretman prilagođen vašim potrebama.':
+    'Surrender to complete relaxation with our professional massages. From classic relaxation to deep tissue — every treatment tailored to your needs.',
+  'Relaksaciona (60/90 min)': 'Relaxation (60/90 min)',
+  'Hot Stone masaža': 'Hot Stone massage',
+  'Duboka tkivna masaža': 'Deep tissue massage',
+  'Aromaterapeutska masaža': 'Aromatherapy massage',
+  'Facial Tretmani': 'Facial Treatments',
+  'Oživite sjaj vaše kože uz naše premium facial tretmane. Koristimo vrhunske kozmetičke preparate za vidljive rezultate već posle prvog tretmana.':
+    'Revive the glow of your skin with our premium facial treatments. We use top-quality cosmetic products for visible results after the very first session.',
+  'Duboko čišćenje lica': 'Deep cleansing facial',
+  'Anti-aging hidratacija': 'Anti-aging hydration',
+  'Vitamin C lifting tretman': 'Vitamin C lifting treatment',
+  Mikrodermoabrazija: 'Microdermabrasion',
+  'Body Tretmani': 'Body Treatments',
+  'Celovekovni tretmani tela za potpuno obnavljanje kože. Pelingi, obloge i aromaterapija koji hranjaju, detoksikuju i revitalizuju vaše telo.':
+    'Full-body treatments for complete skin renewal. Peels, wraps and aromatherapy that nourish, detox and revitalise your body.',
+  'Morski so peling': 'Sea salt scrub',
+  'Čokoladna obloga': 'Chocolate wrap',
+  'Alge detoks obloga': 'Algae detox wrap',
+  'Argan oil tretman': 'Argan oil treatment',
+  'Saune & Vodeni Tretmani': 'Saunas & Water Treatments',
+  'Očistite telo i um u našim premium saunama i hidromasažnim kadama. Idealno za detoksikaciju, smanjenje stresa i jačanje imuniteta.':
+    'Cleanse body and mind in our premium saunas and hydro-massage baths. Ideal for detoxification, stress relief and boosting immunity.',
+  'Finska sauna': 'Finnish sauna',
+  'Infracrvena sauna': 'Infrared sauna',
+  'Jacuzzi & hidromasaža': 'Jacuzzi & hydromassage',
+  'Parna kupka': 'Steam bath',
+  'Manikir & Pedikir': 'Manicure & Pedicure',
+  'Savršeni nokti od vrha glave do pete. Naši nail tehničari koriste vrhunske materijale i tehnike za dugotrajne i prelepe rezultate.':
+    'Perfect nails from top to toe. Our nail technicians use premium materials and techniques for long-lasting, beautiful results.',
+  'Klasični manikir & pedikir': 'Classic manicure & pedicure',
+  'Gel lak & shellac': 'Gel polish & shellac',
+  'SPA manikir s peelingom': 'SPA manicure with peeling',
+  'Ukrašavanje noktiju': 'Nail art',
+  'Spa Doživljaj': 'Spa Experience',
+  'Potpuno uranjanje u svet spa & wellness kulture. Personalizovani holistički tretmani koji integrišu masažu, aromu i vodene elemente u jedno nezaboravno iskustvo.':
+    'Total immersion in the world of spa & wellness culture. Personalised holistic treatments integrating massage, aroma and water elements into one unforgettable experience.',
+  'Full-day spa program': 'Full-day spa programme',
+  'Kombinovani tretmani': 'Combined treatments',
+  'Privatna spa kabina': 'Private spa cabin',
+  'Personalizovani plan': 'Personalised plan',
+  Aromaterapija: 'Aromatherapy',
+  'Iskusite moć eteričnih ulja u holističkim tretmanima koji harmonišu telo, um i duh. Svaki miris pažljivo odabran za vaše stanje i raspoloženje.':
+    'Experience the power of essential oils in holistic treatments that harmonise body, mind and spirit. Every scent carefully chosen for your state and mood.',
+  'Difuzija eteričnih ulja': 'Essential oil diffusion',
+  'Chakra balansiranje': 'Chakra balancing',
+  'Kristalna terapija': 'Crystal therapy',
+
+  // ── Offers / Packages ───────────────────────────────────────
+  'Transparentne cene bez skrivenih troškova — izaberite paket koji odgovara vašim željama':
+    'Transparent pricing with no hidden costs — choose the package that matches your desires',
+  'Relax Paket': 'Relax Package',
+  'Savršen uvod u svet opuštanja': 'The perfect introduction to the world of relaxation',
+  'od 3.500 RSD': 'from 3,500 RSD',
+  'Relaksaciona masaža (60 min)': 'Relaxation massage (60 min)',
+  'Korišćenje saune (45 min)': 'Sauna use (45 min)',
+  'Čaj dobrodošlice': 'Welcome tea',
+  'Peškir i kućni ogrtač': 'Towel & robe',
+  'Mirni prostor za odmor': 'Quiet relaxation lounge',
+  Rezervišite: 'Book Now',
+  'Spa Deluxe Paket': 'Spa Deluxe Package',
+  'Vrhunsko iskustvo luksuza i obnove': 'The ultimate luxury and renewal experience',
+  'od 8.500 RSD': 'from 8,500 RSD',
+  Najpopularnije: 'Most Popular',
+  'Aromaterapeutska masaža (90 min)': 'Aromatherapy massage (90 min)',
+  'Facial tretman po izboru': 'Facial treatment of your choice',
+  'Korišćenje saune & jacuzzija': 'Sauna & jacuzzi access',
+  'Body peling tretman': 'Body scrub treatment',
+  'Čaj & lagana poslastica': 'Tea & light refreshment',
+  'Kućni ogrtač & papuče': 'Robe & slippers',
+  'Romantični Paket': 'Romantic Package',
+  'Ceo Dan u Spa': 'Full Spa Day',
+  'Neograničeni pristup svim sadržajima': 'Unlimited access to all facilities',
+  'od 5.500 RSD': 'from 5,500 RSD',
+  'Neograničena sauna & parna kupka': 'Unlimited sauna & steam bath',
+  'Jacuzzi & bazenska zona': 'Jacuzzi & pool area',
+  'Relaks zona & ležaljke': 'Relaxation zone & sun loungers',
+  'Osvežavajući napitak po dolasku': 'Refreshing drink on arrival',
+  'Ručak u spa restoranu': 'Lunch at the spa restaurant',
+  'Ogrtač, papuče i peškir': 'Robe, slippers & towel',
+  'Za parove — nezaboravno zajedničko iskustvo': 'For couples — an unforgettable shared experience',
+  'od 14.000 RSD': 'from 14,000 RSD',
+  'Masaža za parove (60 min)': 'Couples massage (60 min)',
+  'Privatni jacuzzi (60 min)': 'Private jacuzzi (60 min)',
+  'Vino & voće dobrodošlice': 'Welcome wine & fruit',
+  'Dekorisana privatna kabina': 'Decorated private cabin',
+  'Individualni Tretman': 'Individual Treatment',
+  'Prilagođen isključivo vašim željama': 'Tailored exclusively to your wishes',
+  'Po dogovoru': 'On request',
+  'Konsultacija sa terapeutom': 'Therapist consultation',
+  'Kombinacija po izboru': 'Custom combination',
+  'Prioritetno zakazivanje': 'Priority scheduling',
+  'Personalizovani program': 'Personalised programme',
+  'Dugoročno praćenje': 'Long-term follow-up',
+  'Kontaktirajte Nas': 'Contact Us',
+
+  // ── Contact ─────────────────────────────────────────────────
+  'Kontaktirajte nas i rezervišite termin — odgovaramo u najkraćem roku':
+    'Contact us and book your appointment — we respond promptly',
+  'Pošaljite Upit ili Rezervišite': 'Send an Inquiry or Book',
+  'Spa Deluxe — Niš': 'Spa Deluxe — Niš',
+  'Ime i prezime': 'Full Name',
+  'Email adresa': 'Email Address',
+  Poruka: 'Message',
+  'Uspešno poslato!': 'Successfully sent!',
+  'Javićemo vam se u najkraćem mogućem roku radi dogovora o terminu.':
+    'We will get back to you shortly to arrange your appointment.',
+  'Ime i prezime *': 'Full Name *',
+  'Email adresa *': 'Email Address *',
+  'Poruka *': 'Message *',
+  'Vaše ime': 'Your name',
+  'vas@email.com': 'you@email.com',
+  'Opišite željeni tretman, upit ili preferisani termin...':
+    'Describe your desired treatment, inquiry or preferred time slot...',
+  'Pošalji Poruku': 'Send Message',
+  'Kontakt Informacije': 'Contact Information',
+  Email: 'Email',
+  Telefon: 'Phone',
+  Adresa: 'Address',
+  'Radno vreme': 'Working Hours',
+  'info@spadeluxe.rs': 'info@spadeluxe.rs',
+  '+381 18 123 456': '+381 18 123 456',
+  'Obrenovićeva 5, Niš': 'Obrenovićeva 5, Niš',
+  'Pon–Sub 9–21h | Ned 10–18h': 'Mon–Sat 9am–9pm | Sun 10am–6pm',
+
+  // ── Footer ──────────────────────────────────────────────────
+  'Premium spa & wellness centar u srcu Niša. Posvećeni smo vašem opuštanju, lepoti i dobrobiti.':
+    'Premium spa & wellness centre in the heart of Niš. Dedicated to your relaxation, beauty and well-being.',
+  Navigacija: 'Navigation',
+  'Sva prava zadržana.': 'All rights reserved.',
+
+  // ── About page ──────────────────────────────────────────────
+  'Otvoreni svaki dan': 'Open every day',
+  'Pon–Sub 9–21h ✦': 'Mon–Sat 9am–9pm ✦',
+  'Vaš mir je naša <0>misija</0> ✨': 'Your peace is our <0>mission</0> ✨',
+  'Spa Deluxe je premium spa & wellness centar u <0>srcu Niša</0>, posvećen vašem opuštanju, lepoti i dobrobiti.':
+    'Spa Deluxe is a premium spa & wellness centre in the <0>heart of Niš</0>, dedicated to your relaxation, beauty and well-being.',
+  'Koristimo <0>premium kozmetičke preparate i savremene tehnike</0> kako bismo svakom gostu pružili nezaboravno iskustvo koje ostavlja trag na telu i duši.':
+    'We use <0>premium cosmetic products and modern techniques</0> to give every guest an unforgettable experience that leaves a mark on body and soul.',
+};
+
+export default common;
